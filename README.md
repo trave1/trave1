@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**trave1/trave1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Figured i would take the standard template and use it as a questionnaire
 
-Here are some ideas to get you started:
+"Here are some ideas to get you started":
 
 - 🔭 I’m currently working on ...
+Linux Homelab server set up, local AI tools, linux based media pipeline. Many other unfinished unpublished Portfolio projects.
+
 - 🌱 I’m currently learning ...
+Linux! been having fun diving down everything i could do with my own server, pretty soon im going to be working on Teliscale to be able to access my entire stack remotely. 
+
 - 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
+Anything and everything
+
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
+TDB
+  
 - ⚡ Fun fact: ...
+  Steven Wright: "Tell a man that there are 400 billion stars and he'll believe you. Tell him a bench has wet paint and he has to touch it."
 -->
