@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christian Travers — Resume</title>
+<style>
+  :root{
+    --ink:#1a1d21; --muted:#5b6470; --line:#e3e6ea;
+    --band:#14181d; --band2:#232a33; --accent:#e07a2b; --accent-ink:#c25f16;
+    --chip:#f3f5f7;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink); background:#eceff2; line-height:1.5; font-size:14px;
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .page{
+    max-width:8.5in; margin:24px auto; background:#fff; box-shadow:0 6px 30px rgba(0,0,0,.15);
+  }
+  /* ---------- header band ---------- */
+  header{
+    background:linear-gradient(135deg,var(--band) 0%,var(--band2) 100%);
+    color:#fff; padding:30px 40px 26px; position:relative;
+  }
+  header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--accent);}
+  /* footer = header style, flipped (gradient mirrored, accent line on top) */
+  .sig-footer{
+    background:linear-gradient(315deg,var(--band) 0%,var(--band2) 100%);
+    padding:20px 40px 10px; position:relative;
+    display:flex; justify-content:flex-end; align-items:flex-end;
+  }
+  .sig-footer::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--accent);}
+  .sig-footer img{max-width:340px; max-height:118px; height:auto;}
+  .name{font-size:40px; font-weight:800; letter-spacing:.14em; margin:0; text-transform:uppercase;}
+  .tagline{margin:6px 0 0; color:#c9d2dc; font-size:13.5px; letter-spacing:.02em; font-weight:500;}
+  .contact{margin-top:14px; display:flex; flex-wrap:wrap; gap:6px 22px; font-size:12.5px; color:#dfe6ee;}
+  .contact span{white-space:nowrap;}
+  .contact b{color:var(--accent); font-weight:700; margin-right:4px;}
+  /* ---------- body grid ---------- */
+  .body{
+    display:grid; grid-template-columns:32% 68%;
+    background:linear-gradient(to right,
+      #f7f9fb 0, #f7f9fb 32%,
+      #e3e6ea 32%, #e3e6ea calc(32% + 1px),
+      #fff calc(32% + 1px), #fff 100%);
+  }
+  .side{padding:26px 26px 30px; background:transparent; border-right:0;}
+  .main{padding:26px 34px 34px;}
+  h2{
+    font-size:12px; text-transform:uppercase; letter-spacing:.13em; color:var(--accent-ink);
+    margin:0 0 10px; padding-bottom:6px; border-bottom:2px solid var(--accent); font-weight:800;
+  }
+  .side h2{margin-top:0;}
+  .side section, .main section{margin-bottom:22px;}
+  .side section:last-child, .main section:last-child{margin-bottom:0;}
+  /* skills */
+  .skill{margin-bottom:11px;}
+  .skill .k{font-weight:700; font-size:12.5px; color:var(--ink);}
+  .skill .v{font-size:12.5px; color:var(--muted); margin-top:1px;}
+  .chips{display:flex; flex-wrap:wrap; gap:5px; margin-top:2px;}
+  .chip{background:var(--chip); border:1px solid var(--line); border-radius:20px; padding:2px 9px; font-size:11.5px; color:#3a424c;}
+  /* main entries */
+  .entry{margin-bottom:16px;}
+  .entry:last-child{margin-bottom:0;}
+  .role{font-size:15px; font-weight:800; color:var(--ink); margin:0;}
+  .meta{display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap;}
+  .org{color:var(--accent-ink); font-weight:700; font-size:13px;}
+  .dates{color:var(--muted); font-size:11.5px; white-space:nowrap; font-weight:600;}
+  .blurb{margin:5px 0 6px; font-size:13px; color:#333a42;}
+  ul.pts{margin:4px 0 0; padding-left:17px;}
+  ul.pts li{margin-bottom:3px; font-size:12.8px; color:#33393f;}
+  .summary{font-size:13.3px; color:#2c333a; margin:0;}
+  .lead{color:var(--accent-ink); font-weight:700;}
+  /* print */
+  @media print{
+    body{background:#fff; font-size:12.5px;}
+    .page{max-width:none; margin:0; box-shadow:none;}
+    @page{size:letter; margin:0;}
+    header{padding:24px 34px 20px;}
+    .side{background:transparent;}
+    .entry, .skill{break-inside:avoid;}
+    .main section{margin-bottom:14px;}
+    .main .entry{margin-bottom:11px;}
+    ul.pts li{margin-bottom:2px;}
+    .sig-footer{padding:12px 40px 8px;}
+    .sig-footer img{max-width:300px; max-height:74px;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1 class="name">Christian Travers</h1>
+    <p class="tagline">Remote Technical &amp; Customer Support · Self-Taught Technologist · Hands-On Troubleshooter</p>
+    <div class="contact">
+      <span><b>Email</b>ChristianTravers9@gmail.com</span>
+      <span><b>Phone</b>443-397-1010</span>
+      <span><b>Location</b>Delmar, MD · Eastern Time</span>
+      <span><b>Work</b>Remote · open to travel</span>
+    </div>
+  </header>
+
+  <div class="body">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="side">
+
+      <section>
+        <h2>Core Skills</h2>
+        <div class="skill"><div class="k">Operating Systems</div>
+          <div class="v">Windows (lifelong), Linux (CachyOS/Arch daily driver + headless server), macOS (professional support), iOS &amp; Android</div></div>
+        <div class="skill"><div class="k">Remote Support</div>
+          <div class="v">Phone, chat, email, screen share, remote diagnostics; proprietary ticketing systems; WFM/scheduling (Humanity, NICE)</div></div>
+        <div class="skill"><div class="k">Networking</div>
+          <div class="v">Home network setup &amp; troubleshooting, VPN config, 2FA, IP configuration, firewall basics, Tailscale mesh</div></div>
+        <div class="skill"><div class="k">Hardware</div>
+          <div class="v">PC building, component diagnostics (GPU/RAM/storage), data recovery from failing drives</div></div>
+        <div class="skill"><div class="k">Virtualization</div>
+          <div class="v">libvirt/QEMU/KVM (Win11 guest, UEFI/Secure Boot, TPM 2.0, VirtIO); Wine/Proton compatibility layers</div></div>
+        <div class="skill"><div class="k">Automation (AI-assisted)</div>
+          <div class="v">Designs small tools, has AI generate the scripts, then tests, deploys, and documents them; comfortable running &amp; maintaining Bash and Python</div></div>
+        <div class="skill"><div class="k">AI Operations</div>
+          <div class="v">Local LLM deployment (Ollama, LM Studio), whisper.cpp GPU transcription, MCP agent tooling</div></div>
+        <div class="skill"><div class="k">Documentation</div>
+          <div class="v">Structured Obsidian knowledge base, build logs, dated change logs, one-page cheatsheets</div></div>
+      </section>
+
+      <section>
+        <h2>Software</h2>
+        <div class="chips">
+          <span class="chip">Microsoft 365</span><span class="chip">Google Workspace</span><span class="chip">LibreOffice</span>
+          <span class="chip">Slack</span><span class="chip">Teams</span><span class="chip">Zoom</span><span class="chip">Zendesk-style ticketing</span>
+          <span class="chip">Adobe Suite</span><span class="chip">DaVinci Resolve</span><span class="chip">OBS Studio</span>
+          <span class="chip">Krita</span><span class="chip">Clip Studio Paint</span><span class="chip">Procreate</span><span class="chip">Canva</span>
+          <span class="chip">ffmpeg / NVENC</span>
+          <span class="chip">LM Studio</span><span class="chip">Ollama</span><span class="chip">Claude Code</span>
+          <span class="chip">Tailscale</span><span class="chip">RustDesk</span><span class="chip">Parsec</span><span class="chip">AnyDesk</span><span class="chip">FileZilla (FTP)</span>
+          <span class="chip" style="border-style:dashed;color:#7a828c;font-style:italic;">…and much more</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>What I'm About</h2>
+        <p class="summary" style="font-size:12.5px">Self-motivated and productive working from home since 2020. Reliable, clear communicator, I own my work and I don't let things fall through the cracks. Unfamiliar software is a fun challenge, not a blocker.</p>
+      </section>
+
+    </aside>
+
+    <!-- ================= MAIN ================= -->
+    <main class="main">
+
+      <section>
+        <h2>Summary</h2>
+        <p class="summary"><span class="lead">A self-taught tech fanatic who learns professional software for fun,</span> with years of remote technical and customer support experience across consumer electronics and software. I diagnose everything from a customer's login to a failing hard drive, and I'm just as comfortable explaining it back to someone who isn't technical. I run a documented headless Linux homelab, taught myself Linux and migrated my whole workflow to it in about a week, and I've never encountered a system or framework I couldn't learn quickly when given the chance.</p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+
+        <div class="entry">
+          <div class="meta"><p class="role">Technical Support Representative</p><span class="dates">Apr 2026 – Present</span></div>
+          <div class="org">Teleperformance (AC Client)</div>
+          <p class="blurb">High-volume inbound phone support for iPhone, iPad, Mac, and Apple Watch users across all current iOS versions, from first symptom to resolution.</p>
+          <ul class="pts">
+            <li>Resolve login issues and perform account access and recovery daily following identity verification procedures</li>
+            <li>Run remote diagnostics to isolate hardware vs. software issues in real time, and schedule in-store service when hardware needs it</li>
+            <li>Document interactions accurately in a proprietary case-logging system for tracking and follow-up</li>
+            <li>Consistently high customer satisfaction across my tenure, with progressively improving metrics</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="meta"><p class="role">Remote Support Contractor — TurboTax</p><span class="dates">2025 – 2026 · two tax seasons</span></div>
+          <div class="org">Working Solutions &amp; Omni Interactions (Intuit)</div>
+          <p class="blurb">Inbound phone and screen-share support for a major consumer tax platform on both PC and Mac, as a fully independent contractor managing my own equipment, schedule, and training.</p>
+          <ul class="pts">
+            <li>Troubleshoot software issues, login problems, e-file rejects, and user errors in real time</li>
+            <li>Walk customers through complex tasks via screen sharing, adapting to every level of technical ability</li>
+            <li>Navigate multiple systems and tools (Slack, Teams, VPNs, 2FA) to research and resolve issues efficiently</li>
+            <li>Exceeded metric goals week after week</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="meta"><p class="role">Admissions Specialist</p><span class="dates">Jun 2020 – Jun 2022</span></div>
+          <div class="org">Penn Foster</div>
+          <p class="blurb">Consultative, quota-carried sales role guiding prospective students through the most crucial step, enrolling, over phone, email, and appointment.</p>
+          <ul class="pts">
+            <li>Exceeded sales goals with high conversion rates while managing high call volumes</li>
+            <li>Walked prospects through program details and the full enrollment process with patience and clarity</li>
+            <li>Onboarded new students and taught them to navigate their platform, breaking down confusing information and making it accessible</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="meta"><p class="role">Operations &amp; Receiving</p><span class="dates">Jan 2018 – Jan 2020</span></div>
+          <div class="org">Kane Logistics</div>
+          <p class="blurb">Operated heavy machinery and moved thousands of shipments daily for Sam's Clubs across the Northeast, and stepped into leadership when the operation needed it.</p>
+          <ul class="pts">
+            <li>Traveled to new facilities in Maryland, Illinois, and Pennsylvania to lead small teams standing up new contracts and training new hires</li>
+            <li>Covered the night-shift operations-manager seat for several months and trained the replacement</li>
+            <li>Received, counted, documented, and shipped large volumes accurately every day</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Home Lab &amp; Technical Projects</h2>
+        <ul class="pts">
+          <li>Administer a headless Linux server entirely over the network (Sunshine/Moonlight, RustDesk, documented SSH fallback)</li>
+          <li>Taught myself Linux and migrated my entire workflow to CachyOS/Arch from scratch in about a week</li>
+          <li>Run local LLM services and AI agent operations with MCP tooling on my own hardware</li>
+          <li>Built a documented toolbox of AI-assisted automation (backup snapshots, remote-desktop rescue, media transcode pipeline), each written up so nothing depends on memory</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Personal Ventures</h2>
+        <ul class="pts">
+          <li><b>Gaming community &amp; modding:</b> run modded game servers (Minecraft, Arma, 7 Days to Die), published my own mod list on CurseForge, and run a Discord community, years of self-driven troubleshooting and tier-1 support for players, for the love of it</li>
+          <li><b>Ecommerce:</b> built a profitable reselling business across eBay, Amazon, and Facebook Marketplace, sourcing, pricing, shipping, customer handling, and fulfillment</li>
+          <li><b>Design:</b> self-taught across the Adobe suite; design t-shirts, decals, branding, and merch for content creators and small businesses on commission</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="sig-footer">
+    <img src="signature.png" alt="Christian Travers" onerror="this.style.display='none'">
+  </footer>
+</div>
+</body>
+</html>
