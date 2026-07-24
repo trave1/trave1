@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Figured i would take the standard template and use it as a questionnaire
+Figured i would take the standard template and use it as a questionnaire -- I have plans to upload some of my portfolio projects here and a few other things.. but for now
 
 "Here are some ideas to get you started":
 
