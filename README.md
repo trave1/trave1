@@ -18,9 +18,8 @@ Anything and everything
 
 ### 📫 How to reach me ...
 - **Resume:** [Christian Travers - Master Resume](./Christian%20Travers%20-%20Master%20Resume.pdf)
-- Email: TDB
-- LinkedIn: TDB
-- Twitter/X: TDB
+Small personal footprint by choice, no LinkedIn or socials. Happy to walk through my work directly in an interview.
+
 
 ### ⚡ Fun fact ...
 Steven Wright: "Tell a man that there are 400 billion stars and he'll believe you. Tell him a bench has wet paint and he has to touch it."
