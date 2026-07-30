@@ -1,7 +1,9 @@
 ## Hi there 👋
 
-Figured i would take the standard template and use it as a questionnaire -- I have plans to upload some of my portfolio projects here and a few other things.. but for now
+Small personal footprint by choice, no LinkedIn or socials. Happy to walk through my work directly in an interview.
 
+- **Resume:** [Christian Travers - Master Resume](./Christian%20Travers%20-%20Master%20Resume.pdf)
+  
 ---
 
 ### 🔭 I'm currently working on ...
@@ -16,10 +18,6 @@ Linux! been having fun diving down everything i could do with my own server, pre
 ### 👯 I'm looking to collaborate on ...
 Anything and everything
 
-### 📫 How to reach me ...
-- **Resume:** [Christian Travers - Master Resume](./Christian%20Travers%20-%20Master%20Resume.pdf)
-Small personal footprint by choice, no LinkedIn or socials. Happy to walk through my work directly in an interview.
-
 
 ### ⚡ Fun fact ...
 Steven Wright: "Tell a man that there are 400 billion stars and he'll believe you. Tell him a bench has wet paint and he has to touch it."
@@ -32,7 +30,7 @@ Coming soon! Check back as I upload:
 - Homelab architecture & config files
 - AI tools projects  
 - Media pipeline setup
+- Video log editor for long work sessions
+- Plug and play Job search tool using claude and all popular employment API's (currently functional and most likely how I found you )
 
 ---
-
-*Last updated: 2026*
